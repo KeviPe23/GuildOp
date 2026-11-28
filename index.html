@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08172b">
+  <meta name="description" content="Conoce GuildOp, una propuesta de plataforma para moderación asistida por IA y analítica de comunidades de Discord.">
+  <title>GuildOp | Comunidades mejor informadas</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Iconos reutilizables, sin dependencias externas -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-defs" aria-hidden="true" focusable="false">
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 16V9m5 7V5m5 11v-6"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2Z"/><path d="m19 17 .8 2.2L22 20l-2.2.8L19 23l-.8-2.2L16 20l2.2-.8L19 17Z"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h7M11 17.5h7"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2H3Z"/><path d="M17 5a3 3 0 0 1 0 6m2 9h2v-2a6 6 0 0 0-4-5.65"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.07 0l3-3A5 5 0 0 0 13 2.93l-1.72 1.72"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3A5 5 0 0 0 11 21.07l1.72-1.72"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header" id="cabecera">
+    <div class="container nav-row">
+      <a class="brand" href="#inicio" aria-label="GuildOp, ir al inicio">
+        <span class="brand-mark" aria-hidden="true"><span>G</span><span class="brand-orbit"></span></span>
+        <span class="brand-name">Guild<span>Op</span><small>by GuildIntelligence</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú de navegación">
+        <svg class="icon"><use href="#i-menu"/></svg>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link is-active">Inicio</a>
+        <a href="#funciones" class="nav-link">Funciones</a>
+        <a href="#proceso" class="nav-link">Cómo funciona</a>
+        <a href="#beneficios" class="nav-link">Beneficios</a>
+        <a href="#planes" class="nav-link">Planes</a>
+        <a href="demo.html" class="nav-link nav-demo">Probar módulos</a>
+        <a href="#contacto" class="nav-link nav-contact">Contacto <svg class="icon small"><use href="#i-arrow"/></svg></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- 1. INICIO -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> PROYECTO DE INGENIERÍA DE SOFTWARE</span>
+          <h1 id="hero-title">Tu comunidad tiene mucho que decir. <span>GuildOp te ayuda a entenderla.</span></h1>
+          <p class="hero-description">Una plataforma propuesta para apoyar la moderación, generar resúmenes con inteligencia artificial y comprender la actividad de los servidores de Discord desde un solo lugar.</p>
+          <div class="hero-actions">
+            <a href="demo.html" class="btn btn-primary">Explorar demo interactiva <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <a href="#proceso" class="btn btn-secondary">Conocer el proceso</a>
+          </div>
+          <div class="hero-highlights" aria-label="Áreas principales de la plataforma">
+            <span><svg class="icon"><use href="#i-shield"/></svg> Moderación asistida</span>
+            <span><svg class="icon"><use href="#i-chart"/></svg> Analítica centralizada</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="preview-window" role="img" aria-label="Vista conceptual del dashboard de GuildOp con estadísticas ilustrativas y actividad por horarios">
+            <div class="preview-topbar"><div class="preview-dots"><i></i><i></i><i></i></div><span>GuildOp / Dashboard</span><span class="preview-status"><span></span> Vista conceptual</span></div>
+            <div class="preview-inner">
+              <div class="preview-side"><span class="mini-logo">G</span><span class="side-active"></span><span></span><span></span><span></span></div>
+              <div class="preview-content">
+                <div class="preview-welcome"><div><small>Resumen del servidor</small><strong>Actividad de la comunidad</strong></div><span class="sample-badge">DATOS DE EJEMPLO</span></div>
+                <div class="preview-stats"><div><span>Mensajes</span><strong>12 480</strong><small>Periodo ilustrativo</small></div><div><span>Incidencias</span><strong>38</strong><small>Revisión propuesta</small></div><div><span>Canales</span><strong>12</strong><small>Monitoreo simulado</small></div></div>
+                <div class="preview-panels"><div class="preview-chart"><div class="chart-heading"><span>Actividad por horario</span><span>7 días</span></div><div class="bar-chart" aria-hidden="true"><i style="--bar:36%"></i><i style="--bar:58%"></i><i style="--bar:43%"></i><i style="--bar:76%"></i><i style="--bar:53%"></i><i style="--bar:93%"></i><i style="--bar:72%"></i><i style="--bar:48%"></i><i style="--bar:83%"></i><i style="--bar:65%"></i></div><div class="chart-axis"><span>08:00</span><span>14:00</span><span>20:00</span></div></div><div class="preview-alerts"><span class="panel-title">Moderación</span><div><b class="alert-dot aqua"></b><span>Actividad registrada</span></div><div><b class="alert-dot amber"></b><span>Revisión de incidencias</span></div><div><b class="alert-dot lilac"></b><span>Resumen de mensajes</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="floating-label"><svg class="icon"><use href="#i-spark"/></svg><div><strong>Información más clara</strong><small>Para mejores decisiones</small></div></div>
+        </div>
+      </div>
+      <div class="container hero-bottom"><span>GESTIÓN DE COMUNIDADES</span><span class="line"></span><span>MODERACIÓN + IA + DATOS</span></div>
+    </section>
+
+    <!-- 2. FUNCIONALIDADES -->
+    <section class="section features-section" id="funciones" aria-labelledby="funciones-title">
+      <div class="container">
+        <div class="section-heading center"><span class="kicker">02 / FUNCIONALIDADES</span><h2 id="funciones-title">Herramientas pensadas para <span>comunidades activas</span></h2><p>GuildOp reúne en un dashboard las capacidades propuestas para observar, comprender y moderar la actividad de Discord.</p></div>
+<div class="module-overview" aria-label="Tres módulos funcionales de GuildOp">
+          <a class="module-overview-card" href="demo.html#m1-servidores"><span class="overview-number">M1</span><h3>M1. Gestión de Datos e Integración con Discord</h3><p>Registra servidores de prueba, configura canales autorizados y simula la captura de mensajes.</p><span class="overview-link">Explorar M1 →</span></a>
+          <a class="module-overview-card" href="demo.html#m2-usuarios"><span class="overview-number">M2</span><h3>M2. Seguridad, Control de Acceso, Moderación y Suscripciones</h3><p>Gestiona roles e invitaciones, revisa incidencias y consulta las opciones Free y Premium.</p><span class="overview-link">Explorar M2 →</span></a>
+          <a class="module-overview-card" href="demo.html#m3-resumenes"><span class="overview-number">M3</span><h3>M3. Dashboard Analítico y Resúmenes con IA</h3><p>Genera síntesis locales, consulta métricas y prepara reportes descargables como PDF.</p><span class="overview-link">Explorar M3 →</span></a>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card"><div class="feature-icon purple"><svg class="icon"><use href="#i-shield"/></svg></div><h3>Moderación asistida</h3><p>Detección local mediante reglas configurables; el apoyo de IA forma parte del diseño futuro.</p><span class="feature-tag">M2</span><a class="feature-open" href="demo.html#m2-moderacion">Explorar función <span aria-hidden="true">→</span></a></article>
+          <article class="feature-card"><div class="feature-icon cyan"><svg class="icon"><use href="#i-bell"/></svg></div><h3>Alertas y notificaciones</h3><p>Seguimiento de incidencias desde el panel y avisos configurables para usuarios autorizados.</p><span class="feature-tag">M2</span><a class="feature-open" href="demo.html#m2-moderacion">Explorar función <span aria-hidden="true">→</span></a></article>
+          <article class="feature-card"><div class="feature-icon amber"><svg class="icon"><use href="#i-spark"/></svg></div><h3>Resúmenes con IA</h3><p>Síntesis estadística y extractiva local de conversaciones; la IA real aún no está integrada.</p><span class="feature-tag">M3</span><a class="feature-open" href="demo.html#m3-resumenes">Explorar función <span aria-hidden="true">→</span></a></article>
+          <article class="feature-card"><div class="feature-icon blue"><svg class="icon"><use href="#i-chart"/></svg></div><h3>Analítica y reportes</h3><p>Indicadores de participación, tendencias, horarios de actividad y reportes en PDF.</p><span class="feature-tag">M3</span><a class="feature-open" href="demo.html#m3-analitica">Explorar función <span aria-hidden="true">→</span></a></article>
+          <article class="feature-card"><div class="feature-icon cyan"><svg class="icon"><use href="#i-server"/></svg></div><h3>Canales monitoreados</h3><p>Selección de servidores y canales autorizados para concentrar el análisis donde importa.</p><span class="feature-tag">M1</span><a class="feature-open" href="demo.html#m1-servidores">Explorar función <span aria-hidden="true">→</span></a></article>
+          <article class="feature-card"><div class="feature-icon purple"><svg class="icon"><use href="#i-users"/></svg></div><h3>Roles y permisos</h3><p>Acceso diferenciado para administradores, moderadores y lectores de cada servidor.</p><span class="feature-tag">M2</span><a class="feature-open" href="demo.html#m2-usuarios">Explorar función <span aria-hidden="true">→</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="demo-promo" aria-labelledby="demo-promo-title"><div class="container demo-promo-inner"><div><span class="kicker">DEMOSTRACIÓN FUNCIONAL EN EL NAVEGADOR</span><h2 id="demo-promo-title">No solo leas sobre GuildOp. <span>Pruébalo.</span></h2><p>Explora los tres módulos de GuildOp: crea servidores de prueba, configura canales, administra roles, evalúa mensajes, consulta incidencias, genera resúmenes locales y explora reportes.</p><p class="demo-promo-note">Datos de demostración almacenados en tu navegador. Sin conexión real a Discord, IA o pagos.</p></div><a class="btn btn-primary" href="demo.html">Abrir panel interactivo <svg class="icon"><use href="#i-arrow"/></svg></a></div></section>
+
+    <!-- 3. CÓMO FUNCIONA -->
+    <section class="section steps-section" id="proceso" aria-labelledby="proceso-title">
+      <div class="container">
+        <div class="section-heading"><span class="kicker">03 / CÓMO FUNCIONA</span><h2 id="proceso-title">De las conversaciones a <span>información útil</span></h2><p>El flujo de uso diseñado para GuildOp se organiza en tres pasos.</p></div>
+        <div class="steps-grid">
+          <article class="step-card"><span class="step-num">01</span><div class="step-icon"><svg class="icon"><use href="#i-server"/></svg></div><h3>Vincula tu servidor</h3><p>Un administrador conecta un servidor existente de Discord con los permisos necesarios.</p></article>
+          <article class="step-card"><span class="step-num">02</span><div class="step-icon"><svg class="icon"><use href="#i-lock"/></svg></div><h3>Selecciona los canales</h3><p>Configura cuáles canales autorizados podrán utilizarse para el monitoreo y el análisis.</p></article>
+          <article class="step-card"><span class="step-num">03</span><div class="step-icon"><svg class="icon"><use href="#i-chart"/></svg></div><h3>Consulta resultados</h3><p>Revisa incidencias, resúmenes y métricas desde el dashboard según tu rol.</p></article>
+        </div>
+        <p class="process-note"><svg class="icon"><use href="#i-shield"/></svg> El diseño de GuildOp contempla el respeto de permisos y la revisión humana de posibles incidencias.</p>
+      </div>
+    </section>
+
+    <!-- 4. BENEFICIOS -->
+    <section class="section benefits-section" id="beneficios" aria-labelledby="beneficios-title">
+      <div class="container benefits-grid">
+        <div><span class="kicker">04 / BENEFICIOS</span><h2 id="beneficios-title">Menos información dispersa. <span>Más contexto para decidir.</span></h2><p>GuildOp está pensado para equipos que necesitan comprender comunidades con muchos mensajes, sin perder el control sobre quién puede consultar y gestionar la información.</p><a href="#planes" class="text-link">Conocer los planes propuestos <svg class="icon"><use href="#i-arrow"/></svg></a></div>
+        <div class="benefit-list">
+          <div class="benefit-row"><span><svg class="icon"><use href="#i-check"/></svg></span><div><h3>Supervisión centralizada</h3><p>Información relevante de la comunidad reunida en una interfaz.</p></div></div>
+          <div class="benefit-row"><span><svg class="icon"><use href="#i-check"/></svg></span><div><h3>Apoyo al equipo de moderación</h3><p>Posibles incidencias organizadas para facilitar su revisión.</p></div></div>
+          <div class="benefit-row"><span><svg class="icon"><use href="#i-check"/></svg></span><div><h3>Lectura más rápida de conversaciones</h3><p>Resúmenes de los temas relevantes de un canal o periodo.</p></div></div>
+          <div class="benefit-row"><span><svg class="icon"><use href="#i-check"/></svg></span><div><h3>Decisiones basadas en indicadores</h3><p>Tendencias de participación, actividad y uso de canales.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PLANES -->
+    <section class="section pricing-section" id="planes" aria-labelledby="planes-title">
+      <div class="container"><div class="section-heading center"><span class="kicker">05 / PLANES</span><h2 id="planes-title">Una propuesta para <span>cada comunidad</span></h2><p>La funcionalidad de suscripciones de M2 contempla planes Free y Premium. Sus características comerciales se presentan como referencia del diseño.</p></div>
+        <div class="pricing-grid">
+          <article class="price-card"><div class="price-head"><span>Free</span><span class="plan-label">Plan propuesto</span></div><h3>Empieza a conocer tu comunidad</h3><div class="price-value">Sin costo <small>· propuesta</small></div><p>Un punto de partida para explorar las funcionalidades básicas de GuildOp.</p><ul><li><svg class="icon"><use href="#i-check"/></svg> Consulta básica de actividad</li><li><svg class="icon"><use href="#i-check"/></svg> Gestión de servidores y canales</li><li><svg class="icon"><use href="#i-check"/></svg> Acceso por roles</li></ul><button class="btn btn-plan" type="button" data-plan="free">Ver detalles del plan <svg class="icon"><use href="#i-arrow"/></svg></button></article>
+          <article class="price-card featured"><div class="price-head"><span>Premium</span><span class="plan-label highlight">Concepto de ampliación</span></div><h3>Más herramientas para el análisis</h3><div class="price-value">Precio por definir</div><p>Un plan previsto para equipos que requieren mayores capacidades de consulta y análisis.</p><ul><li><svg class="icon"><use href="#i-check"/></svg> Capacidades ampliadas de IA</li><li><svg class="icon"><use href="#i-check"/></svg> Analítica y reportes avanzados</li><li><svg class="icon"><use href="#i-check"/></svg> Límites de uso superiores</li></ul><button class="btn btn-primary btn-plan" type="button" data-plan="premium">Ver detalles del plan <svg class="icon"><use href="#i-arrow"/></svg></button></article>
+        </div>
+        <p class="pricing-disclaimer">Los planes son parte de la propuesta académica de GuildOp. La contratación y los pagos no están habilitados en esta demostración.</p>
+      </div>
+    </section>
+
+    <!-- 6. CONTACTO / PIE DE PÁGINA -->
+    <section class="section contact-section" id="contacto" aria-labelledby="contact-title">
+      <div class="container"><div class="contact-card"><div class="contact-orb" aria-hidden="true"></div><div class="contact-content"><span class="kicker">06 / CONTACTO Y PROYECTO</span><h2 id="contact-title">Una nueva forma de <span>entender tu comunidad.</span></h2><p>GuildOp es una propuesta académica desarrollada por GuildIntelligence. Esta página presenta su visión y las funcionalidades previstas. También incluye un panel local de demostración para probar flujos sin servicios externos.</p><div class="contact-actions"><a class="btn btn-primary" href="#inicio">Volver al inicio <svg class="icon"><use href="#i-arrow"/></svg></a><button id="shareButton" class="btn btn-secondary" type="button"><svg class="icon"><use href="#i-link"/></svg> Copiar enlace</button></div><p class="share-feedback" id="shareFeedback" aria-live="polite"></p></div></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-content"><a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true"><span>G</span></span><span class="brand-name">Guild<span>Op</span><small>by GuildIntelligence</small></span></a><p>Proyecto académico de Ingeniería de Software. <span id="year">2026</span>.</p><a href="#inicio" class="footer-top">Volver arriba ↑</a></div></footer>
+
+  <dialog class="plan-dialog" id="planDialog" aria-labelledby="dialogTitle"><button class="dialog-close" id="dialogClose" type="button" aria-label="Cerrar detalle del plan"><svg class="icon"><use href="#i-close"/></svg></button><span class="kicker">SUSCRIPCIONES · M2</span><h2 id="dialogTitle">Plan</h2><p id="dialogDescription"></p><p class="dialog-note">Esta información corresponde al diseño del proyecto. No hay cobros ni contrataciones activas.</p><button class="btn btn-primary" id="dialogOkay" type="button">Entendido</button></dialog>
+</body>
+</html>

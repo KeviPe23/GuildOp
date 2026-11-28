@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071526">
+  <meta name="description" content="Demostración interactiva de los tres módulos funcionales de GuildOp (M1, M2 y M3).">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="demo.css">
+  <script src="demo.js" defer></script>
+  <title>GuildOp | Demo de los tres módulos</title>
+</head>
+<body>
+  <a href="#mainPanel" class="skip">Saltar al contenido</a>
+  <div class="demo-app">
+    <aside class="sidebar" id="sidebar">
+      <a href="index.html" class="logo" aria-label="Ir a landing page"><span class="logo-emblem">G</span><span>Guild<span class="mark">Op</span><small>GuildIntelligence · Demo 3 módulos</small></span></a>
+      <div class="side-label">NAVEGAR POR MÓDULOS</div>
+      <nav id="moduleNav" aria-label="Tres módulos de GuildOp">
+        <a class="module-nav is-active" href="#m1" data-module="m1"><b>01</b><span>M1. Gestión de Datos e Integración con Discord<small>Servidores, canales y captura de mensajes</small></span></a>
+        <a class="module-nav" href="#m2" data-module="m2"><b>02</b><span>M2. Seguridad, Control de Acceso, Moderación y Suscripciones<small>Roles, moderación, alertas y planes</small></span></a>
+        <a class="module-nav" href="#m3" data-module="m3"><b>03</b><span>M3. Dashboard Analítico y Resúmenes con IA<small>Resúmenes, indicadores y reportes PDF</small></span></a>
+      </nav>
+      <div class="sidebar-bottom"><div class="small-status"><span class="status-led"></span> DEMO LOCAL ACTIVA</div><p>Los registros se guardan únicamente en este navegador. No se conecta a cuentas reales.</p><a href="index.html">← Volver a la página principal</a></div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <button id="mobileNav" class="mobile-nav" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span>Menú</span></button>
+        <div class="breadcrumb">GuildOp <span>/</span> <strong id="breadcrumb">M1</strong></div>
+        <div class="top-actions">
+          <label for="activeRole">Explorar como</label>
+          <select id="activeRole" aria-label="Rol para probar los permisos"><option value="Administrador">Administrador</option><option value="Moderador">Moderador</option><option value="Lector">Lector</option></select>
+          <button type="button" class="reset" id="resetDemo" title="Restablecer los datos de ejemplo">Restablecer demo</button>
+        </div>
+      </header>
+      <main id="mainPanel" class="main-panel" tabindex="-1" aria-live="polite"></main>
+      <footer class="work-footer">GuildOp · Prototipo interactivo académico · Sin integración real con Discord, IA, correo ni pagos</footer>
+    </div>
+  </div>
+  <div class="toast" id="toast" aria-live="polite" role="status"></div>
+  <div id="printReport" class="print-report" aria-hidden="true"></div>
+</body>
+</html>
